@@ -9,3 +9,6 @@ Unified AI chat with the original cinematic introduction. Deploy to Vercel (fram
 4. Redeploy, enter the intro, click API access, enter your private password. Models load automatically.
 
 OpenRouter catalog filters zero-price :free models; auto can fall back to configured direct providers. Direct provider model IDs may change. Compare sends two requests and consumes both quotas. Local history is stored in this browser; do not use on shared devices for sensitive chats. Provider privacy policies apply. Responses are currently non-streaming; usage enforcement is at provider level. No public multi-user auth or cloud history. Intended for personal use. No live provider or browser testing performed.
+
+## NVIDIA NIM
+Set `NVIDIA_API_KEY` in Vercel and redeploy. Auto prioritizes Nemotron 3.5 Super VL, with other configured NIM models and OpenRouter fallback. Model access depends on the NVIDIA account; the hosted developer catalog is for prototyping and is not guaranteed unlimited. HTTP 429 skips further attempts on the same provider for that request. NVIDIA usage is not included in the OpenRouter daily counter. No keys are committed.
